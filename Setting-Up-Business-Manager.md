@@ -19,4 +19,15 @@
 
 ![image](https://user-images.githubusercontent.com/55349500/223327767-07383906-df0d-457e-b433-b6a7bec8b1a4.png)
 
-# TEST
+# Configure Product Promotion
+
+<ol>
+  <li>Create a **Promotion**.
+    <ol>
+      <li>On Business Manager, Navigate to **MERCHANT TOOLS > ONLINE MARKETING > PROMOTIONS**.</li>
+      <li>Click **NEW**.</li>
+      <li>Configure the ff:</li>
+    </ol>
+  </li>
+  <li>Fourth item</li>
+</ol>
