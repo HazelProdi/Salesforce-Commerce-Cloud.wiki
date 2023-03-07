@@ -1,5 +1,5 @@
 <ol>
-  <li><b>Administration > Site Development > System Object Type</b></li>
+  <li>On Business Manager, navigate to <b>Administration > Site Development > System Object Type</b></li>
   <li>Click <b>System Object Type</b>  on List (ex. Product).</li>
   <li>Click <b>Attribute Definitions Tab</b> .</li>
   <li>Click <b>New</b>.</li>
