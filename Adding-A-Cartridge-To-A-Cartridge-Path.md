@@ -1,5 +1,3 @@
-# Adding A Cartridge To A Cartridge Path
-
 1. In Business Manager, Go to **ADMINISTRATION > SITES > MANAGE SITES**.
 2. Click the site where you want to add cartridge. In this case, Click _‘TrainingSite’_. 
 
