@@ -19,3 +19,19 @@
   </ol>
   <li>Click <b>Apply</b>.</li>
 </ol>
+
+### To Check the Changes:
+
+<ol>
+  <li>On Business Manager, Navigate to <b>Merchant Tools > Product and Catalogs > Products</b>.</li>
+  <li>On <b>Product Search Section</b>, Enter Product ID. Click <b>Find</b>.</li>
+
+![image](https://user-images.githubusercontent.com/55349500/223353560-73db4309-1d25-44fc-857d-de99e959289b.png)
+  <li>Click <b>Product Name or Product ID</b>. </li>
+
+![image](https://user-images.githubusercontent.com/55349500/223353848-0188334d-6364-4521-af7b-e4f453ce4e30.png)
+  <li>Check if added Attribute Group is displayed. </li>
+
+![image](https://user-images.githubusercontent.com/55349500/223354233-07f8982e-70ac-40e5-940e-f906cc7d8911.png)
+
+</ol>
