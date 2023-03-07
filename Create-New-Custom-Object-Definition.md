@@ -12,14 +12,12 @@
 ![image](https://user-images.githubusercontent.com/55349500/223377258-9cdc4fba-0d79-450e-b1fe-f6790cb7869d.png)
 
   <p>Add more Attribute Definition if necessary.</p>
+ </ol>
 
-  ### To Check the changes:
+ ### To Check the changes:
+
+<ol>
 <li>Click <b>Attribute Definitions Tab</b>. New attribute definition must be on the list.</li>
 
 ![image](https://user-images.githubusercontent.com/55349500/223377715-54bd0515-19cc-4a13-a3a6-80252b96204e.png)
-
-
-
-
-  
- </ol>
+</ol>
